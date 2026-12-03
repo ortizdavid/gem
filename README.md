@@ -2,7 +2,7 @@
 
 Este repositório contém o código-fonte da página oficial do **Go Enterprise Micro**, um template industrial para microserviços em Go (Golang) focado em alta performance, arquitetura limpa (Clean Architecture) e padrões sênior de engenharia.
 
-[🌐 Aceder ao Site Oficial](https://ortizdavid.github.io/go-enterprise-micro-site/)
+[🌐 Aceder ao Site Oficial](https://ortizdavid.github.io/gem)
 
 ---
 
